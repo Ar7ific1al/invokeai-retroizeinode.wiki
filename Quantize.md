@@ -8,4 +8,4 @@ The Quantize node reduces colors of an image, giving them that retro feel.
 - Image: Image to Quantize
 - Colors: Number of colors to reduce the image to, up to a max of 256 colors.
 - Method: How to quantize the image.
-- Kmeans: I'm not sure what this does but have fun with it I guess.
+- Kmeans: I'm not sure what this does but have fun with it I guess. (It **does** have an effect, I'm just not sure exactly what it does!)
