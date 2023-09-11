@@ -1,4 +1,4 @@
-Welcome to the invokeai-retroizeinode wiki!
+Welcome to the Retroize Nodes wiki!
 These nodes are designed for processing existing images, or in the workflow when generating images.
 
 The following image was used with each of the nodes below.
