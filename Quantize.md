@@ -9,3 +9,4 @@ The Quantize node reduces colors of an image, giving them that retro feel.
 - Colors: Number of colors to reduce the image to, up to a max of 256 colors.
 - Method: How to quantize the image.
 - Kmeans: I'm not sure what this does but have fun with it I guess. (It **does** have an effect, I'm just not sure exactly what it does!)
+- Dither: Apply dithering to the image. Pillow's built-in quantizing does not allow applying dithering without a color palette. If this switch is enabled, the image will first be quantized the to `Colors` number of colors, then apply the color palette to the input image with dithering using the retrieved palette.
