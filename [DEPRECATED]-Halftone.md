@@ -1,3 +1,7 @@
+# DEPRECATED
+This node is **deprecated** and no longer supported. It remains in the repository for anyone who might wish to play with it. Do not expect updates to this node. If you want a halftone effect, please visit [JPPhoto's Halftone Node](https://github.com/JPPhoto/halftone-node/tree/main) and give it a whirl instead! If you still insist on using mine for some reason (seriously, don't lol) then you can uncomment the appropriate line in the `__init__.py` to enable this deprecated node.
+
+
 The Halftone node can give the image a halftone-like effect, either colored or grayscale, with three different possible shapes.
 
 ![image](https://github.com/Ar7ific1al/invokeai-retroizeinode/assets/2306586/15003a65-f150-441b-a59e-5dfbb0a3cc40)
